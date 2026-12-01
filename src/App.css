@@ -79,7 +79,7 @@ input:focus, textarea:focus, select:focus{
   }
 }
 
-p.sucess{
+p.success{
   color: green;
 }
 
@@ -110,8 +110,9 @@ nav.navbar .navbar-nav .nav-link.navbar-link{
   font-weight: 400;
   color: #fff !important;
   letter-spacing: 0.8px;
-  padding: 0 25px;
-  font-size: 18px;
+  padding: 0 18px;
+  font-size: 17px;
+  white-space: nowrap;
   opacity: 0.75;
 }
 
@@ -120,7 +121,7 @@ nav.navbar .navbar-nav a.nav-link.navbar-link.active {
     opacity: 1;
 }
 
-span.nav-bar-text{
+span.navbar-text{
   display: flex;
   align-items: center;
 }
@@ -162,14 +163,20 @@ span.nav-bar-text{
   transform: scale(1);
 }
 
-.social-icon a img{
+.social-icon a img,
+.social-icon a svg{
   width: 40%;
+  color: #fff;
   z-index: 1;
   transition: 0.3s ease-in-out;
 }
 
 .social-icon a:hover img{
   filter: brightness(0) saturate(100%) invert(0%) sepia(7%) saturate(98%) hue-rotate(346deg) brightness(95%) contrast(86%);
+}
+
+.social-icon a:hover svg{
+  color: #121212;
 }
 
 .navbar-text button{
@@ -276,7 +283,7 @@ nav.navbar .navbar-toggler[aria-expanded="true"] .navbar-toggler-icon{
 .banner .tagline{
   font-weight: 700;
   letter-spacing: 0.8px;
-  padding: 8px 10px;
+  padding: 10px 12px;
   background: linear-gradient(90.21deg, rgba(170, 54, 124, 0.5) -5.91%, rgba(74, 47, 189, 0.5) 111.58%);
   border: 1px solid rgba(255, 255, 255, 0.5);
   font-size: 20px;
@@ -346,7 +353,7 @@ nav.navbar .navbar-toggler[aria-expanded="true"] .navbar-toggler-icon{
 
 /* Skills CSS */
 .skill {
-  padding: 0 0 50px 0;
+  padding: 40px 0 70px 0;
   position: relative;
 }
 
@@ -355,7 +362,7 @@ nav.navbar .navbar-toggler[aria-expanded="true"] .navbar-toggler-icon{
   border-radius: 64px;
   text-align: center;
   padding: 60px 50px;
-  margin-top: -60px;
+  margin-top: 0;
 }
 
 .skill h2{
@@ -711,4 +718,364 @@ nav.navbar .navbar-toggler[aria-expanded="true"] .navbar-toggler-icon{
   color: #B8B8B8;
   letter-spacing: 0.5px;
   margin-top: 20px;
+}
+
+/* Shared Section Tag */
+.section-tag{
+  display: inline-block;
+  font-weight: 700;
+  letter-spacing: 0.8px;
+  padding: 6px 14px;
+  background: linear-gradient(90.21deg, rgba(170, 54, 124, 0.35) -5.91%, rgba(74, 47, 189, 0.35) 111.58%);
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  border-radius: 999px;
+  font-size: 14px;
+  margin-bottom: 14px;
+}
+
+/* About Css */
+.about{
+  padding: 70px 0 40px 0;
+}
+
+.about-bx{
+  background: #151515;
+  border-radius: 48px;
+  padding: 56px 48px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.about-bx h2{
+  font-size: 40px;
+  font-weight: 700;
+  margin-bottom: 18px;
+}
+
+.about-bx p{
+  color: #B8B8B8;
+  font-size: 17px;
+  line-height: 1.6em;
+  margin-bottom: 14px;
+}
+
+.about-card{
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 24px;
+  padding: 24px;
+  height: 100%;
+  transition: transform 0.25s ease, border-color 0.25s ease;
+}
+
+.about-card:hover{
+  transform: translateY(-4px);
+  border-color: rgba(170, 54, 124, 0.7);
+}
+
+.about-card-icon{
+  width: 48px;
+  height: 48px;
+  border-radius: 14px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(90.21deg, #AA367C -5.91%, #4A2FBD 111.58%);
+  color: #fff;
+  margin-bottom: 14px;
+}
+
+.about-card h3{
+  font-size: 20px;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.about-card p{
+  font-size: 14px;
+  margin-bottom: 0;
+}
+
+/* Swiper Controls for Skills */
+.skill-slider{
+  width: 90%;
+  padding: 10px 36px 44px 36px;
+}
+
+.skill-slider .swiper-button-prev,
+.skill-slider .swiper-button-next{
+  color: #fff;
+  width: 36px;
+  height: 36px;
+}
+
+.skill-slider .swiper-button-prev::after,
+.skill-slider .swiper-button-next::after{
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.skill-slider .swiper-pagination-bullet{
+  background: rgba(255, 255, 255, 0.45);
+  opacity: 1;
+}
+
+.skill-slider .swiper-pagination-bullet-active{
+  background: linear-gradient(90.21deg, #AA367C -5.91%, #4A2FBD 111.58%);
+}
+
+/* Project Card Layout, Screenshot Slot & Footer Links */
+.project-card{
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  background: #151515;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 26px;
+  overflow: hidden;
+  transition: transform 0.3s ease, border-color 0.3s ease;
+}
+
+.project-card:hover{
+  transform: translateY(-4px);
+  border-color: rgba(170, 54, 124, 0.75);
+}
+
+.project-card .proj-imgbx{
+  border-radius: 0;
+  margin-bottom: 0;
+  aspect-ratio: 16 / 10;
+  background: #1d1d22;
+}
+
+.project-card .proj-imgbx img{
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.proj-screenshot-placeholder{
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 20px;
+  text-align: center;
+  color: #B8B8B8;
+  background: linear-gradient(135deg, rgba(170, 54, 124, 0.16), rgba(74, 47, 189, 0.16));
+  border-bottom: 1px dashed rgba(255, 255, 255, 0.2);
+}
+
+.proj-screenshot-placeholder span{
+  font-size: 14px;
+  letter-spacing: 0.4px;
+}
+
+.proj-card-footer{
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  gap: 8px;
+}
+
+.proj-card-footer h4{
+  font-size: 20px;
+  font-weight: 700;
+  color: #fff;
+}
+
+.proj-card-footer p{
+  color: #B8B8B8;
+  font-size: 14px;
+  line-height: 1.45em;
+  margin: 0 0 12px 0;
+  text-align: left;
+  width: 100%;
+  flex: 1;
+}
+
+.proj-github-link{
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  width: 100%;
+  padding: 11px 16px;
+  border-radius: 14px;
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  color: #fff;
+  font-weight: 600;
+  font-size: 15px;
+  background: rgba(255, 255, 255, 0.05);
+  transition: background 0.3s ease, border-color 0.3s ease;
+}
+
+.proj-github-link:hover{
+  color: #fff;
+  border-color: transparent;
+  background: linear-gradient(90.21deg, #AA367C -5.91%, #4A2FBD 111.58%);
+}
+
+/* Education Css */
+.education{
+  padding: 80px 0;
+  background: #121212;
+}
+
+.education-header{
+  text-align: center;
+  max-width: 680px;
+  margin: 0 auto 48px auto;
+}
+
+.education-header h2{
+  font-size: 45px;
+  font-weight: 700;
+  margin-bottom: 14px;
+}
+
+.education-header p{
+  color: #B8B8B8;
+  font-size: 18px;
+  line-height: 1.5em;
+}
+
+.education-group h3{
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 24px;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.education-list{
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.education-card{
+  background: #151515;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-left: 4px solid #AA367C;
+  border-radius: 20px;
+  padding: 24px;
+}
+
+.education-period{
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+  font-weight: 700;
+  color: #e4a3cb;
+  margin-bottom: 8px;
+}
+
+.education-card h4{
+  font-size: 21px;
+  font-weight: 700;
+  margin-bottom: 4px;
+}
+
+.education-institution{
+  display: block;
+  font-size: 14px;
+  color: #9f8ef4;
+  margin-bottom: 10px;
+}
+
+.education-card p{
+  color: #B8B8B8;
+  font-size: 15px;
+  line-height: 1.55em;
+}
+
+/* Contact Feedback Contrast */
+.contact p.success{
+  color: #d1fae5;
+  font-weight: 600;
+}
+
+.contact p.danger{
+  color: #fee2e2;
+  font-weight: 600;
+}
+
+/* Responsive Adjustments */
+@media (max-width: 991px){
+  nav.navbar a.navbar-brand{
+    width: 18%;
+  }
+
+  nav.navbar .navbar-collapse{
+    background: #151515;
+    padding: 20px;
+    border-radius: 20px;
+    margin-top: 12px;
+  }
+
+  span.navbar-text{
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+    margin-top: 16px;
+  }
+
+  .social-icon{
+    margin-left: 0;
+  }
+
+  .navbar-text button{
+    margin-left: 0;
+  }
+
+  .banner{
+    padding: 160px 0 80px 0;
+  }
+
+  .banner h1{
+    font-size: 46px;
+  }
+
+  .about-bx,
+  .skill-bx{
+    padding: 40px 26px;
+    border-radius: 36px;
+  }
+
+  .project p{
+    width: 90%;
+  }
+
+  .newsletter-bx{
+    padding: 48px 32px;
+  }
+}
+
+@media (max-width: 575px){
+  .banner h1{
+    font-size: 36px;
+  }
+
+  .new-email-bx{
+    flex-direction: column;
+    gap: 10px;
+    padding: 12px;
+  }
+
+  .new-email-bx button{
+    width: 100%;
+    padding: 14px 24px;
+  }
+
+  .footer img{
+    width: 45%;
+    margin-bottom: 16px;
+  }
 }

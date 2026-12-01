@@ -1,6 +1,6 @@
 # Portfolio Dev
 
-Portfólio pessoal desenvolvido com **React**, criado para apresentar meus projetos, habilidades, experiências e conhecimentos na área de desenvolvimento de software.
+Portfólio pessoal desenvolvido com **React** e **Vite**, criado para apresentar meus projetos, habilidades, experiências e conhecimentos na área de desenvolvimento de software.
 
 O projeto também funciona como um ambiente de estudo prático, onde aplico conceitos de **Front-End, componentização, responsividade, organização de código e desenvolvimento de interfaces**.
 
@@ -11,11 +11,15 @@ O projeto também funciona como um ambiente de estudo prático, onde aplico conc
 As principais tecnologias utilizadas no projeto são:
 
 * **React**
+* **Vite**
 * **JavaScript**
 * **HTML5**
 * **CSS3**
-* **React-Bootstrap**
-* **Bootstrap**
+* **React-Bootstrap & Bootstrap**
+* **React Bootstrap Icons**
+* **Animate.css**
+* **Swiper**
+* **Vitest & Testing Library**
 * **Git & GitHub**
 
 ---
@@ -71,20 +75,33 @@ Links e formas de entrar em contato comigo, além de minhas principais redes pro
 A organização inicial do projeto segue uma estrutura baseada em componentes React:
 
 ```text
-portfolio-dev/
+personal-portfolio/
 ├── public/
-│   ├── index.html
+│   ├── favicon.ico
+│   ├── manifest.json
 │   └── ...
 │
 ├── src/
 │   ├── assets/
 │   ├── components/
-│   │   └── NavBar/
-│   ├── App.js
+│   │   ├── NavBar.jsx
+│   │   ├── Banner.jsx
+│   │   ├── About.jsx
+│   │   ├── Skills.jsx
+│   │   ├── Projects.jsx
+│   │   ├── ProjectCard.jsx
+│   │   ├── Education.jsx
+│   │   ├── Contact.jsx
+│   │   ├── Footer.jsx
+│   │   ├── SocialLinks.jsx
+│   │   └── TrackVisibility.jsx
+│   ├── App.jsx
 │   ├── App.css
-│   ├── index.js
+│   ├── main.jsx
 │   └── ...
 │
+├── index.html
+├── vite.config.js
 ├── package.json
 ├── package-lock.json
 └── README.md
@@ -117,30 +134,34 @@ npm install
 ### 4. Execute o projeto
 
 ```bash
-npm start
+npm run dev
 ```
 
 A aplicação estará disponível, por padrão, em:
 
 ```text
-http://localhost:3000
+http://localhost:5173
 ```
 
 ---
 
 ## Scripts disponíveis
 
-### `npm start`
+### `npm run dev`
 
-Executa a aplicação em ambiente de desenvolvimento.
+Executa a aplicação em ambiente de desenvolvimento com Vite.
 
 ### `npm test`
 
-Executa os testes disponíveis no projeto.
+Executa os testes disponíveis no projeto com Vitest.
 
 ### `npm run build`
 
-Gera uma versão otimizada da aplicação para produção.
+Gera uma versão otimizada da aplicação para produção na pasta `dist/`.
+
+### `npm run preview`
+
+Serve localmente o build de produção gerado em `dist/`.
 
 ---
 
