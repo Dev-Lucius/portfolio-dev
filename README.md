@@ -1,229 +1,150 @@
 # Portfolio Dev
 
-Portfólio pessoal desenvolvido com **React** e **Vite**, criado para apresentar meus projetos, habilidades, experiências e conhecimentos na área de desenvolvimento de software.
+Portfólio pessoal de **Lucas Oliveira**, desenvolvido com **React** e **Vite**, criado para apresentar minha trajetória, habilidades técnicas, formação acadêmica e projetos em desenvolvimento de software.
 
-O projeto também funciona como um ambiente de estudo prático, onde aplico conceitos de **Front-End, componentização, responsividade, organização de código e desenvolvimento de interfaces**.
+[![React](https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=white)](https://react.dev/)
+[![Vite](https://img.shields.io/badge/Vite-8-646CFF?logo=vite&logoColor=white)](https://vite.dev/)
+[![Vitest](https://img.shields.io/badge/Vitest-5-6E9F18?logo=vitest&logoColor=white)](https://vitest.dev/)
+[![GitHub Pages](https://img.shields.io/badge/Deploy-GitHub%20Pages-222222?logo=github)](https://dev-lucius.github.io/portfolio-dev/)
 
----
-
-## Tecnologias
-
-As principais tecnologias utilizadas no projeto são:
-
-* **React**
-* **Vite**
-* **JavaScript**
-* **HTML5**
-* **CSS3**
-* **React-Bootstrap & Bootstrap**
-* **React Bootstrap Icons**
-* **Animate.css**
-* **Swiper**
-* **Vitest & Testing Library**
-* **Git & GitHub**
+🔗 **Acesse o projeto ao vivo:** [dev-lucius.github.io/portfolio-dev](https://dev-lucius.github.io/portfolio-dev/)
 
 ---
 
-## Objetivos do projeto
+## Preview
 
-Este portfólio foi desenvolvido com alguns objetivos principais:
-
-* Criar uma apresentação profissional para minha carreira como desenvolvedor;
-* Organizar e apresentar projetos acadêmicos e pessoais;
-* Praticar desenvolvimento de interfaces com React;
-* Aprimorar conhecimentos em componentização;
-* Trabalhar responsividade e experiência do usuário;
-* Experimentar novas tecnologias e conceitos de Front-End;
-* Manter um projeto em constante evolução.
+> 📌 *Espaço reservado para captura de tela ou GIF do portfólio em execução.*
+> Para adicionar um preview, salve a imagem no repositório (ex.: `docs/preview.png`) e referencie com `![Preview do Portfólio](./docs/preview.png)`.
 
 ---
 
-## Estrutura do Portfólio
+## Seções Implementadas
 
-A proposta do portfólio é reunir diferentes informações sobre minha trajetória como desenvolvedor.
-
-Entre as principais seções planejadas estão:
-
-### Home
-
-Apresentação inicial e uma breve introdução sobre meu perfil como desenvolvedor.
-
-### Sobre mim
-
-Informações sobre minha trajetória acadêmica, interesses e objetivos profissionais.
-
-### Skills
-
-Tecnologias, linguagens, ferramentas e conceitos que fazem parte dos meus estudos e projetos.
-
-### Projetos
-
-Apresentação dos principais projetos desenvolvidos durante meus estudos e experiências práticas.
-
-### Formação
-
-Informações relacionadas à minha formação acadêmica e cursos complementares.
-
-### Contato
-
-Links e formas de entrar em contato comigo, além de minhas principais redes profissionais.
+| Seção | Componente | Descrição |
+| :--- | :--- | :--- |
+| **Navegação** | `NavBar.jsx` | Barra fixa responsiva com links de rolagem suave e redes sociais. |
+| **Home** | `Banner.jsx` | Apresentação inicial com texto rotativo animado e chamada para contato. |
+| **Sobre mim** | `About.jsx` | Resumo profissional e pilares técnicos (Back-End, Front-End, Bancos de Dados e Arquitetura). |
+| **Skills** | `Skills.jsx` | Carrossel interativo e responsivo com **Swiper** apresentando tecnologias e fundamentos. |
+| **Projetos** | `Projects.jsx` / `ProjectCard.jsx` | Galeria com filtro por categoria (*Todos*, *Front-End*, *Back-End*), área reservada para prints e link direto ao GitHub abaixo de cada card. |
+| **Formação** | `Education.jsx` | Formação acadêmica em Análise e Desenvolvimento de Sistemas e cursos complementares. |
+| **Contato** | `Contact.jsx` | Formulário interativo com validação de campos e feedback visual. |
+| **Rodapé** | `Footer.jsx` | Caixa de newsletter, links sociais (`SocialLinks.jsx`) e direitos autorais. |
 
 ---
 
-## Estrutura do projeto
+## Tecnologias Utilizadas
 
-A organização inicial do projeto segue uma estrutura baseada em componentes React:
+* **Core & Build:** React 19, Vite 8, JavaScript (ES Modules), HTML5, CSS3
+* **UI, Layout & Animações:** Bootstrap 5, React-Bootstrap, React Bootstrap Icons, Animate.css, Swiper, `IntersectionObserver` (`TrackVisibility.jsx`)
+* **Testes:** Vitest, Testing Library (`@testing-library/react`, `@testing-library/jest-dom`), `jsdom`
+* **CI/CD & Hospedagem:** GitHub Actions + GitHub Pages
+
+---
+
+## Estrutura do Projeto
 
 ```text
-personal-portfolio/
+portfolio-dev/
+├── .github/
+│   └── workflows/
+│       └── deploy.yml
 ├── public/
 │   ├── favicon.ico
+│   ├── logo192.png
+│   ├── logo512.png
 │   ├── manifest.json
-│   └── ...
-│
+│   └── robots.txt
 ├── src/
 │   ├── assets/
+│   │   ├── font/
+│   │   └── img/
 │   ├── components/
-│   │   ├── NavBar.jsx
-│   │   ├── Banner.jsx
 │   │   ├── About.jsx
-│   │   ├── Skills.jsx
-│   │   ├── Projects.jsx
-│   │   ├── ProjectCard.jsx
-│   │   ├── Education.jsx
+│   │   ├── Banner.jsx
 │   │   ├── Contact.jsx
+│   │   ├── Education.jsx
 │   │   ├── Footer.jsx
+│   │   ├── NavBar.jsx
+│   │   ├── ProjectCard.jsx
+│   │   ├── Projects.jsx
+│   │   ├── Skills.jsx
 │   │   ├── SocialLinks.jsx
 │   │   └── TrackVisibility.jsx
-│   ├── App.jsx
 │   ├── App.css
+│   ├── App.jsx
+│   ├── App.test.jsx
+│   ├── index.css
 │   ├── main.jsx
-│   └── ...
-│
+│   └── setupTests.js
 ├── index.html
-├── vite.config.js
 ├── package.json
 ├── package-lock.json
+├── vite.config.js
 └── README.md
 ```
 
-A estrutura pode ser modificada conforme novas páginas, componentes e funcionalidades forem adicionados ao projeto.
-
 ---
 
-## Como executar o projeto
+## Como Executar Localmente
 
-### 1. Clone o repositório
+### Pré-requisitos
+* **Node.js** (`^20.19.0` ou `>=22.12.0`) e **npm** instalados.
+
+### Passo a passo
 
 ```bash
+# 1. Clone o repositório
 git clone https://github.com/Dev-Lucius/portfolio-dev.git
-```
 
-### 2. Acesse o diretório
-
-```bash
+# 2. Acesse o diretório do projeto
 cd portfolio-dev
-```
 
-### 3. Instale as dependências
-
-```bash
+# 3. Instale as dependências
 npm install
-```
 
-### 4. Execute o projeto
-
-```bash
+# 4. Inicie o servidor de desenvolvimento
 npm run dev
 ```
 
-A aplicação estará disponível, por padrão, em:
+A aplicação ficará disponível em `http://localhost:5173/portfolio-dev/`.
 
-```text
-http://localhost:5173
-```
+### Scripts Disponíveis
 
----
-
-## Scripts disponíveis
-
-### `npm run dev`
-
-Executa a aplicação em ambiente de desenvolvimento com Vite.
-
-### `npm test`
-
-Executa os testes disponíveis no projeto com Vitest.
-
-### `npm run build`
-
-Gera uma versão otimizada da aplicação para produção na pasta `dist/`.
-
-### `npm run preview`
-
-Serve localmente o build de produção gerado em `dist/`.
+| Comando | Descrição |
+| :--- | :--- |
+| `npm run dev` | Inicia o servidor de desenvolvimento com Vite (HMR). |
+| `npm test` | Executa a suíte de testes unitários com Vitest. |
+| `npm run test:watch` | Executa os testes em modo observação. |
+| `npm run build` | Gera o bundle otimizado para produção na pasta `dist/`. |
+| `npm run preview` | Serve localmente os arquivos gerados em `dist/`. |
 
 ---
 
-## Desenvolvimento
+## Deploy Automático (CI/CD)
 
-Durante o desenvolvimento do projeto, estou explorando principalmente:
+O deploy para o **GitHub Pages** é automatizado pelo workflow [`.github/workflows/deploy.yml`](./.github/workflows/deploy.yml). A cada `push` na branch `main` (ou disparo manual via *Actions*), o pipeline:
 
-```text
-React
-├── Componentização
-├── Props
-├── State
-├── Hooks
-├── Eventos
-└── Organização de componentesString
-```
-
-Além disso, o projeto serve para praticar conceitos de:
-
-```text
-Front-End
-├── HTML semântico
-├── CSS
-├── Responsividade
-├── Flexbox
-├── Grid
-├── Position
-├── Bootstrap
-└── UI/UX
-```
+1. Instala as dependências com `npm ci`;
+2. Executa os testes com `npm test`;
+3. Gera o build de produção com `npm run build` (usando `base: '/portfolio-dev/'` no `vite.config.js`);
+4. Publica a pasta `dist/` no ambiente `github-pages`.
 
 ---
 
-## Status do projeto
+## Próximas Melhorias
 
-- **Em desenvolvimento**
-
-O portfólio está sendo construído gradualmente e novas seções, componentes e funcionalidades serão adicionados conforme o projeto evoluir.
-
----
-
-## Links
-
-* **GitHub:** [Dev-Lucius](https://github.com/Dev-Lucius)
-* **Repositório:** [portfolio-dev](https://github.com/Dev-Lucius/portfolio-dev)
-
----
-
-## Aprendizados
-
-Este projeto faz parte da minha jornada de aprendizado em desenvolvimento de software e tem como objetivo transformar conceitos estudados em aplicações práticas.
-
-A ideia é utilizar o próprio portfólio como um projeto contínuo, permitindo experimentar novas tecnologias e melhorar constantemente a qualidade do código, da interface e da experiência do usuário.
+* [ ] Adicionar capturas de tela reais nos cards da seção de **Projetos** (`imgUrl` em `Projects.jsx`).
+* [ ] Integrar o formulário de **Contato** com um serviço de envio de e-mails (ex.: EmailJS ou Formspree).
+* [ ] Atualizar os links de LinkedIn e outras redes sociais em `SocialLinks.jsx`.
+* [ ] Incluir uma captura de tela principal na seção **Preview** deste `README.md`.
 
 ---
 
 ## Autor
 
-**Lucas Oliveira**
+**Lucas Oliveira** — Estudante de **Análise e Desenvolvimento de Sistemas**, com foco em **Back-End, Front-End, bancos de dados e arquitetura de software**.
 
-Estudante de **Análise e Desenvolvimento de Sistemas**, com foco em desenvolvimento **Back-End, Front-End, bancos de dados e arquitetura de software**.
-
----
-
-- Este projeto está em constante evolução.
+* **Portfólio ao Vivo:** [dev-lucius.github.io/portfolio-dev](https://dev-lucius.github.io/portfolio-dev/)
+* **GitHub:** [github.com/Dev-Lucius](https://github.com/Dev-Lucius)
+* **Repositório:** [Dev-Lucius/portfolio-dev](https://github.com/Dev-Lucius/portfolio-dev)
